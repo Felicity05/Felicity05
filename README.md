@@ -1,94 +1,168 @@
+<div align="center">
+
 # Hi, I'm Arelys 👋
 
-### Full-Stack Software Engineer | React • TypeScript • Java • .NET
+### Full-Stack Software Engineer
+
+**React • TypeScript • Java • .NET**
+
+Building thoughtful, reliable products across frontend and backend.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)]( https://linkedin.com/in/arelysalvarez)
+
+</div>
+
+---
+
+## 👩‍💻 About Me
 
 I'm a full-stack software engineer with a strong frontend focus and experience building customer-facing products, backend services, and distributed systems across industries including **music, banking, and home services**.
 
-I've worked on products used at scale through projects for **Spotify, Citi, and Groundworks**, collaborating across product, design, and engineering teams to turn complex problems into reliable, intuitive software.
+I've contributed to products used at scale through projects for **Spotify, Citi, and Groundworks**, collaborating across product, design, and engineering teams to turn complex requirements into reliable, intuitive software.
 
-I care about building software that is not only technically sound, but genuinely useful to the people using it.
+I especially enjoy working at the intersection of **product thinking and engineering** — understanding the problem behind a feature, not just implementing the ticket.
+
+```ts
+const arelys = {
+  role: "Full-Stack Software Engineer",
+  location: "New York City",
+  strengths: ["Frontend", "Full-Stack Development"],
+  currentlyLearning: [
+    "Next.js",
+    "System Design",
+    "Distributed Systems",
+    "Event-Driven Architecture"
+  ],
+  outsideOfCode: ["Cuban Salsa 💃", "Dancing", "Teaching", "Building community"],
+};
+```
 
 ---
 
-## 👩‍💻 What I work with
+## 🛠️ Tech Stack
 
-**Frontend**
-React • Next.js • TypeScript • JavaScript • Angular • HTML • CSS • Tailwind CSS • Material UI • Zustand
+### Frontend
 
-**Backend**
-Java • Spring Boot • C# • .NET • Node.js • Express • Python • Flask • REST • GraphQL
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,angular,html,css,tailwind,materialui" />
+</p>
 
-**Data & Infrastructure**
-PostgreSQL • MySQL • AWS • Azure • Docker • GitHub Actions
+**React • Next.js • TypeScript • JavaScript • Angular • HTML • CSS • Tailwind CSS • Material UI**
 
-**Testing**
-Jest • React Testing Library • JUnit • Jasmine • Karma 
+### Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet,nodejs,express,python,flask,graphql" />
+</p>
+
+**Java • Spring Boot • C# • .NET • Node.js • Express • Python • Flask • GraphQL • REST**
+
+### Data, Cloud & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,aws,azure,docker,githubactions" />
+</p>
+
+**PostgreSQL • MySQL • AWS • Azure • Docker • GitHub Actions**
+
+### Testing
+
+**Jest • React Testing Library • JUnit • Jasmine • Karma**
 
 ---
 
-## 🚀 A few things I've worked on
+## 💼 Experience Highlights
 
 ### 🎵 Spotify for Artists
 
-Contributed to Spotify for Artists, working across a **React/TypeScript frontend and Java/GraphQL services** to help artists better understand and interact with their audience and music performance.
+Contributed to **Spotify for Artists**, working across a React/TypeScript frontend and Java/GraphQL services.
+
+Worked on software that helps artists better understand and interact with their music and audience data.
+
+**Stack:** `React` `TypeScript` `GraphQL` `Java`
+
+---
 
 ### 🏦 Citi Consumer Banking
 
-Built and supported backend services using **Java, Spring Boot, Kafka, and Solace** within a large-scale banking environment where reliability, data consistency, and maintainability were critical.
+Built and supported backend services in a large-scale banking environment where reliability and data consistency were critical.
+
+Worked with event-driven systems and service-to-service communication using Java technologies and messaging infrastructure.
+
+**Stack:** `Java` `Spring Boot` `Kafka` `Solace`
+
+---
 
 ### 🏠 Groundworks
 
-Worked as a full-stack engineer on software supporting the home inspection process, using **Angular, .NET 9, Entity Framework, MySQL, and Azure**.
+Contributed to building a full-stack field service operations platform supporting the home inspection process, working across frontend applications, APIs, data persistence, and cloud infrastructure.
+
+**Stack:** `Angular` `.NET` `Entity Framework` `MySQL` `Azure`
 
 ---
 
-## 🧪 Currently building
+## ✨ Featured Projects
 
 ### 🎧 Moodify
 
-A Spotify-powered application that uses machine learning to create playlists based on the mood you're looking for.
+> Turn your mood into music.
 
-**Tech:** React • TypeScript • Python • Flask • Spotify API • scikit-learn
+A Spotify-powered application that uses machine learning to generate playlists based on the mood you're looking for.
 
-### 🌐 My Portfolio
+**Built with:**
+`React` `TypeScript` `Python` `Flask` `Spotify API` `scikit-learn` `AWs` `GithubActions`
 
-I'm rebuilding my personal portfolio with **Next.js and TypeScript**, with a focus on performance, accessibility, thoughtful UI, and interactive experiences.
-
----
-
-## 🌱 What I'm currently exploring
-
-I'm continuing to deepen my knowledge of:
-
-* System design and distributed systems
-* Reliable event-driven architectures
-* Modern React and Next.js patterns
-* Backend architecture and API design
-* Designing systems for high-scale product environments
+[View Repository →](https://github.com/Felicity05/spotify-mood-playlist-generator)
 
 ---
 
-## 💡 A little about me
+### 🌐 Portfolio — In Progress
 
-Outside of engineering, I'm a Cuban salsa dancer and instructor 💃.
+I'm currently rebuilding my personal portfolio from scratch using **Next.js + TypeScript**.
 
-Teaching dance has surprisingly influenced the way I think about engineering: break complicated ideas into understandable pieces, pay attention to the person on the other side, and keep iterating until things click.
+I'm using the project both as a professional portfolio and as an opportunity to explore modern frontend architecture, accessibility, animation, performance, and thoughtful interaction design.
+
+**Built with:**
+`Next.js` `TypeScript` `React`
+
+[View Repository →](https://github.com/Felicity05/arelys-portfolio)
+
+---
+
+## 🌱 Currently Deepening My Knowledge
+
+```text
+⚛️  Modern React & Next.js Patterns
+🏗️  System Design & Distributed Systems
+⚡  Event-Driven Architectures
+🔄  Reliable APIs & Service Communication
+🧪  Testing & Maintainable Application Design
+```
+
+---
+
+## 💃 Beyond Engineering
+
+I'm also a **Cuban salsa dancer and instructor**.
+
+Teaching dance has influenced how I approach engineering more than I expected: breaking complex concepts into understandable pieces, adapting how I communicate based on the person on the other side, and continuously iterating until things click.
 
 I enjoy working with teams that value **curiosity, collaboration, ownership, and thoughtful product development**.
 
 ---
 
-## 📫 Let's connect
+## 📫 Let's Connect
 
-I'm currently open to **Software Engineering opportunities in NYC and remote-friendly teams**, particularly product-focused environments where engineers have meaningful ownership.
+I'm currently exploring **Software Engineering opportunities in NYC and remote-friendly product teams**, especially environments where engineers have meaningful ownership and influence over what they build.
 
-**LinkedIn:** [linkedin.com/in/arelysalvarez](https://linkedin.com/in/arelysalvarez)
+💼 [LinkedIn](https://linkedin.com/in/arelysalvarez)
 
-**Portfolio:** coming soon...
+📧 [Email me](mailto:aalva456@yahoo.com)
 
-**Email:** aalva456@yahoo.com
+🌐 Portfolio — **Coming soon**
 
----
+<div align="center">
 
-> Building software that makes complicated things feel a little simpler.
+### ✨ Building software that makes complicated things feel a little simpler ✨
 
+</div>
