@@ -8,6 +8,8 @@
 
 Building thoughtful, reliable products across frontend and backend.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-8A2BE2)](https://arelysalvarez.com)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)]( https://linkedin.com/in/arelysalvarez)
 
 </div>
